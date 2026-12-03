@@ -1,0 +1,11 @@
+{
+  "domain": "alarmdotcom_recordings",
+  "name": "TELUS Recordings",
+  "codeowners": ["@Wheemer"],
+  "config_flow": true,
+  "dependencies": ["alarmdotcom", "http", "panel_custom", "websocket_api"],
+  "documentation": "https://github.com/Wheemer/telus-recordings",
+  "issue_tracker": "https://github.com/Wheemer/telus-recordings/issues",
+  "iot_class": "cloud_polling",
+  "version": "0.1.0"
+}
